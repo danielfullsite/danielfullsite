@@ -10,6 +10,6 @@ pip install memora-checks && memora-checks --demo
 - [memora-action](https://github.com/danielfullsite/memora-action) — the GitHub Action that runs the check on every pull request
 - [memora-core](https://github.com/danielfullsite/memora-core) — the reference gate implementation
 
-The number behind it: on 623 BEIR queries, a reranker kept Recall@10 identical and still moved 191 first hits; 24 questions lost their last judged source in the top three. [Replay it offline](https://github.com/danielfullsite/memora-checks/tree/main/research/rank-v3).
+The number behind it: on 3,672 BEIR queries, a cross-encoder reranker kept Recall@10 identical and still moved 1,313 first hits; 214 questions lost their last relevant source from the top three. Same model in fp32 instead of int8: 363 first results changed. [Replay both offline](https://github.com/danielfullsite/memora-checks/tree/main/research).
 
 Built by Daniel Ramonfaur · [memora.services](https://memora.services)
