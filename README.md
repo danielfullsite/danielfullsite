@@ -2,9 +2,11 @@
 
 **Which questions lost their source after your last search update?** Memora Checks compares two versions of a search or RAG system, question by question. It runs locally in Python and Node.js.
 
-In a fictional shop, a change to the search rules broke **2 of 10 questions**. Customers asking about sale returns or shipping to Canada lost the page they needed. A separate edit to delivery times [kept all ten sources](https://github.com/danielfullsite/memora-demo/pull/2).
+**“Can I return a sale item?”** In our fictional shop, the returns policy went from first place to missing from the top five. The [check on PR #16](https://github.com/danielfullsite/memora-demo/pull/16#issuecomment-8193435556) failed because the team had flagged that question. It also warned that the shipping policy dropped out for “Do you ship to Canada?”
 
-**[See the two failures](https://github.com/danielfullsite/memora-demo/pull/1#issuecomment-8161522363)** · [Try your own question without files](https://memora.services/try?utm_source=github#pair) · [Run it on pull requests](https://github.com/danielfullsite/memora-checks/blob/main/docs/guides/github-action.md)
+**[See the 8/10 report](https://danielfullsite.github.io/memora-checks/try/#en/r1/5-1-10-0-2-0-0-0-2-10000-8000)** · [Try your own question](https://danielfullsite.github.io/memora-checks/try/#en/one) · [Set up every PR](https://danielfullsite.github.io/memora-checks/try/#en/pr)
+
+[Ver reporte en español](https://danielfullsite.github.io/memora-checks/try/#es/r1/5-1-10-0-2-0-0-0-2-10000-8000) · [Probar una pregunta](https://danielfullsite.github.io/memora-checks/try/#es/one) · [Configurar cada PR](https://danielfullsite.github.io/memora-checks/try/#es/pr)
 
 If this helped you spot a regression, [star Memora Checks](https://github.com/danielfullsite/memora-checks) to find it again before your next release.
 
