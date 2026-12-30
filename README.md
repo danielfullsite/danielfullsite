@@ -1,14 +1,22 @@
 ## [Memora Checks](https://github.com/danielfullsite/memora-checks)
 
-**Which questions lost their source after your last search update?** Memora Checks compares two versions of a search or RAG system, question by question. It runs locally in Python and Node.js.
+**Your search score went up. Which questions got worse?** In a [LanceDB upgrade on 300 public questions](https://github.com/danielfullsite/memora-checks/blob/main/examples/lancedb-upgrade/eight-losses.md), 282 questions found the right source in the top five, up from 278. Twelve gained a source and **eight lost one**. One paragraph fell from second to eighth.
+
+**[Check one source today](https://memora.services/try?lang=en&utm_source=github#one)** · **[Comprobar una fuente en español](https://memora.services/try?lang=es&utm_source=github#one)**
+
+You only need today's result. Use anonymous labels for the source you trust and the one your search returned. Choose **Save baseline**, keep the file private and [recheck after an update](https://memora.services/try?lang=en&utm_source=github#pair). No account or install.
+
+¿Solo tienes el resultado de hoy? Usa alias para las fuentes, elige **Guardar referencia** y [repite la prueba cuando cambie tu buscador](https://memora.services/try?lang=es&utm_source=github#pair).
+
+If the check helped, [star Memora Checks](https://github.com/danielfullsite/memora-checks) to find it again. If you got stuck, [tell us which step in English or Spanish](https://github.com/danielfullsite/memora-checks/issues/159). Leave out files, questions and IDs.
+
+### See a pull request catch a regression
 
 **“Can I return a sale item?”** In our fictional shop, the returns policy went from first place to missing from the top five. The [check on PR #16](https://github.com/danielfullsite/memora-demo/pull/16#issuecomment-8193435556) failed because the team had flagged that question. It also warned that the shipping policy dropped out for “Do you ship to Canada?”
 
-**[See the 8/10 report](https://danielfullsite.github.io/memora-checks/try/#en/r1/5-1-10-0-2-0-0-0-2-10000-8000)** · [Try your own question](https://danielfullsite.github.io/memora-checks/try/#en/one) · [Set up every PR](https://danielfullsite.github.io/memora-checks/try/#en/pr)
+**[See the 8/10 report](https://danielfullsite.github.io/memora-checks/try/#en/r1/5-1-10-0-2-0-0-0-2-10000-8000)** · [Compare two rankings](https://danielfullsite.github.io/memora-checks/try/#en/one) · [Set up every PR](https://danielfullsite.github.io/memora-checks/try/#en/pr)
 
-[Ver reporte en español](https://danielfullsite.github.io/memora-checks/try/#es/r1/5-1-10-0-2-0-0-0-2-10000-8000) · [Probar una pregunta](https://danielfullsite.github.io/memora-checks/try/#es/one) · [Configurar cada PR](https://danielfullsite.github.io/memora-checks/try/#es/pr)
-
-If this helped you spot a regression, [star Memora Checks](https://github.com/danielfullsite/memora-checks) to find it again before your next release.
+[Ver reporte en español](https://danielfullsite.github.io/memora-checks/try/#es/r1/5-1-10-0-2-0-0-0-2-10000-8000) · [Comparar dos listas](https://danielfullsite.github.io/memora-checks/try/#es/one) · [Configurar cada PR](https://danielfullsite.github.io/memora-checks/try/#es/pr)
 
 ### Try the local demo
 
