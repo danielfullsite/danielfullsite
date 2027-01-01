@@ -1,3 +1,11 @@
+## [Rowfox · Spot the Swap](https://danielfullsite.github.io/rowfox/swap/)
+
+**Two orders traded amounts. The total still matches. Can you find both in 10 seconds?**
+
+[Play today's challenge](https://danielfullsite.github.io/rowfox/swap/) · [Check your own CSV](https://danielfullsite.github.io/rowfox/playground.html) · [View Rowfox on GitHub](https://github.com/danielfullsite/rowfox)
+
+---
+
 ## [Memora Checks](https://github.com/danielfullsite/memora-checks)
 
 **Which questions lost their source after your last search update?** Memora Checks compares two versions of a search or RAG system, question by question. It runs locally in Python and Node.js.
