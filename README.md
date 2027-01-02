@@ -1,3 +1,9 @@
+## Independent developer study
+
+Maintaining Rowfox, I am looking for 12 developers for a short, unassisted first-use study of three open-source tools. **If you have not tried Rowfox yet, [start with the study instructions](https://github.com/danielfullsite/rowfox/issues/53) before reading the example below.** Honest negative feedback is welcome; no star, endorsement, payment or private data required.
+
+---
+
 ## [Rowfox · Spot the Swap](https://danielfullsite.github.io/rowfox/swap/)
 
 **Two orders traded amounts. The total still matches. Can you find both in 10 seconds?**
